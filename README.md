@@ -1,5 +1,7 @@
 # GS1 Shipment Documentation Engine
 
+![Does this shipment ID fit? Check the identifier for 18 numeric characters before verifying its check digit. shipment: S1   ·   shape valid: 1](assets/project-illustration.jpg)
+
 **Portfolio project #10**  
 **Target roles:** Operations  
 **Suggested stack:** Python
