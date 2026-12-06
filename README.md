@@ -1,13 +1,24 @@
-# GS1 Shipment Documentation Engine
+# GS1 Shipment Identifier Validator
 
-![Does this shipment ID fit? Check the identifier for 18 numeric characters before verifying its check digit. shipment: S1   ·   shape valid: 1](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #10**  
-**Target roles:** Operations  
-**Suggested stack:** Python
+## Problem and solution
+Validates GTIN-13, GTIN-14 and SSCC-18 using the GS1 modulo-10 checksum. It checks syntax and checksum, not identifier ownership or shipment authenticity.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+```mermaid
+flowchart LR
+ A[Input] --> B[Validation]
+ B --> C[Decision logic]
+ C --> D[Result]
+```
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+## Quick start
+Python 3.11+; no third-party dependencies.
+
+```bash
+python gs1_validate.py 4006381333931
+python -m unittest discover -s tests
+```
+
+## Limitations and next steps
+PDF labels and batch CSV export remain future additions.
